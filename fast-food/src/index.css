@@ -1,0 +1,38 @@
+.placeholder-x {
+  position: relative;
+  height: 260px;            
+  background: #f8f9fa;      
+  border: 1px solid #212529;
+  overflow: hidden;
+}
+.placeholder-x .box {
+  position: absolute;
+  inset: 16px;
+  border: 1px solid #212529;
+}
+.placeholder-x::before,
+.placeholder-x::after {
+  content: "";
+  position: absolute;
+  top: 16px; bottom: 16px; left: 16px; right: 16px;
+  border-top: 1px solid #212529;
+  transform-origin: center;
+}
+.placeholder-x::before { transform: rotate(45deg); }
+.placeholder-x::after  { transform: rotate(-45deg); }
+
+
+.outer-frame {
+  border: 1px solid #212529;
+}
+
+
+.btn-sketch {
+  border: 1px solid #212529 !important;
+  background: transparent !important;
+  color: #212529 !important;
+}
+.btn-sketch:hover {
+  background: #212529 !important;
+  color: #fff !important;
+}
